@@ -1,0 +1,85 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x550E6FF043891D07",
+      "device": "xc7a100tcsg324-1",
+      "gen_directory": "../../../../project_1.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "None",
+      "tool_version": "2023.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "f_nand_0": ""
+    },
+    "ports": {
+      "CLK100MHZ": {
+        "direction": "I"
+      },
+      "LED": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "SW": {
+        "direction": "I",
+        "left": "6",
+        "right": "0"
+      }
+    },
+    "components": {
+      "f_nand_0": {
+        "vlnv": "xilinx.com:module_ref:f_nand:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_f_nand_0_0",
+        "xci_path": "ip/design_1_f_nand_0_0/design_1_f_nand_0_0.xci",
+        "inst_hier_path": "f_nand_0",
+        "parameters": {
+          "N": {
+            "value": "7"
+          }
+        },
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "f_nand",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "x_in": {
+            "direction": "I",
+            "left": "6",
+            "right": "0"
+          },
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "y_out": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "CLK100MHZ_1": {
+        "ports": [
+          "CLK100MHZ",
+          "f_nand_0/clk"
+        ]
+      },
+      "SW_1": {
+        "ports": [
+          "SW",
+          "f_nand_0/x_in"
+        ]
+      },
+      "f_nand_0_y_out": {
+        "ports": [
+          "f_nand_0/y_out",
+          "LED"
+        ]
+      }
+    }
+  }
+}

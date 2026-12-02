@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_1.srcs/sources_1/new/f_nand.vhd" \
+"../../../../project_1.ip_user_files/bd/design_1/ip/design_1_f_nand_0_0/sim/design_1_f_nand_0_0.vhd" \
+"../../../../project_1.ip_user_files/bd/design_1/sim/design_1.vhd" \
+"../../../../project_1.srcs/sim_1/imports/Assignment_2/tb_template.vhd" \
+
+# Do not sort compile order
+nosort

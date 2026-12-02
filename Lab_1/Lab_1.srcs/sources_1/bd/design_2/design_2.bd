@@ -1,0 +1,118 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xA4C3AAB89BA84FE5",
+      "device": "xc7a100tcsg324-1",
+      "gen_directory": "../../../../Lab_1.gen/sources_1/bd/design_2",
+      "name": "design_2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "None",
+      "tool_version": "2023.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "no_reg_design_0": ""
+    },
+    "ports": {
+      "a": {
+        "direction": "I"
+      },
+      "b": {
+        "direction": "I"
+      },
+      "y": {
+        "direction": "O"
+      },
+      "CLK100MHZ": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_2_CLK100MHZ",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "no_reg_design_0": {
+        "vlnv": "xilinx.com:module_ref:no_reg_design:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_no_reg_design_0_0",
+        "xci_path": "ip/design_2_no_reg_design_0_0/design_2_no_reg_design_0_0.xci",
+        "inst_hier_path": "no_reg_design_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "no_reg_design",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_2_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "a_0": {
+            "direction": "I"
+          },
+          "b_0": {
+            "direction": "I"
+          },
+          "y_0": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "CLK100MHZ_1": {
+        "ports": [
+          "CLK100MHZ",
+          "no_reg_design_0/clk"
+        ]
+      },
+      "a_1": {
+        "ports": [
+          "a",
+          "no_reg_design_0/a_0"
+        ]
+      },
+      "b_1": {
+        "ports": [
+          "b",
+          "no_reg_design_0/b_0"
+        ]
+      },
+      "no_reg_design_0_y_0": {
+        "ports": [
+          "no_reg_design_0/y_0",
+          "y"
+        ]
+      }
+    }
+  }
+}

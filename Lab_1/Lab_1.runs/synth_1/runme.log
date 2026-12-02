@@ -1,0 +1,268 @@
+
+*** Running vivado
+    with args -log design_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1296.445 ; gain = 33.836 ; free physical = 18492 ; free virtual = 28437
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/2023.2/Vivado/2023.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/utils_1/imports/synth_1/design_2_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/utils_1/imports/synth_1/design_2_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Vivado_Tcl 4-1810] synth_design options have changed between reference and incremental; A full resynthesis will be run
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 43392
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2059.066 ; gain = 403.652 ; free physical = 17838 ; free virtual = 27795
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_wrapper' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:24]
+INFO: [Synth 8-3491] module 'design_1' declared at '/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/synth/design_1.vhd:15' bound to instance 'design_1_i' of component 'design_1' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:34]
+INFO: [Synth 8-638] synthesizing module 'design_1' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/synth/design_1.vhd:28]
+INFO: [Synth 8-3491] module 'design_1_no_reg_design_0_0' declared at '/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/ip/design_1_no_reg_design_0_0/synth/design_1_no_reg_design_0_0.vhd:56' bound to instance 'no_reg_design_0' of component 'design_1_no_reg_design_0_0' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/synth/design_1.vhd:46]
+INFO: [Synth 8-638] synthesizing module 'design_1_no_reg_design_0_0' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/ip/design_1_no_reg_design_0_0/synth/design_1_no_reg_design_0_0.vhd:65]
+INFO: [Synth 8-3491] module 'no_reg_design' declared at '/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/sources_1/new/no_reg_design.vhd:34' bound to instance 'U0' of component 'no_reg_design' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/ip/design_1_no_reg_design_0_0/synth/design_1_no_reg_design_0_0.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'no_reg_design' [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/sources_1/new/no_reg_design.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'no_reg_design' (0#1) [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/sources_1/new/no_reg_design.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'design_1_no_reg_design_0_0' (0#1) [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/ip/design_1_no_reg_design_0_0/synth/design_1_no_reg_design_0_0.vhd:65]
+INFO: [Synth 8-256] done synthesizing module 'design_1' (0#1) [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/synth/design_1.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'design_1_wrapper' (0#1) [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:24]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2134.035 ; gain = 478.621 ; free physical = 17772 ; free virtual = 27730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2151.848 ; gain = 496.434 ; free physical = 17759 ; free virtual = 27717
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2151.848 ; gain = 496.434 ; free physical = 17759 ; free virtual = 27717
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2151.848 ; gain = 0.000 ; free physical = 17759 ; free virtual = 27717
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc]
+WARNING: [Vivado 12-584] No ports matched 'a'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:5]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:6]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:7]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:7]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'y'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'y'. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:10]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc:10]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.srcs/constrs_1/imports/RC/constr.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2234.691 ; gain = 0.000 ; free physical = 17737 ; free virtual = 27695
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2234.727 ; gain = 0.000 ; free physical = 17737 ; free virtual = 27695
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17753 ; free virtual = 27711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17754 ; free virtual = 27711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/no_reg_design_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17753 ; free virtual = 27710
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17750 ; free virtual = 27709
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17750 ; free virtual = 27709
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17750 ; free virtual = 27708
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : synth_design options have changed between reference and incremental
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17740 ; free virtual = 27704
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17698 ; free virtual = 27706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17698 ; free virtual = 27706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17698 ; free virtual = 27706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT2 |     1|
+|3     |FDRE |     3|
+|4     |IBUF |     3|
+|5     |OBUF |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2234.727 ; gain = 496.434 ; free physical = 17736 ; free virtual = 27701
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2234.727 ; gain = 579.312 ; free physical = 17736 ; free virtual = 27701
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2234.727 ; gain = 0.000 ; free physical = 18027 ; free virtual = 27992
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2234.727 ; gain = 0.000 ; free physical = 18023 ; free virtual = 27988
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d82bf212
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 7 Warnings, 6 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:40 . Memory (MB): peak = 2234.727 ; gain = 922.406 ; free physical = 18023 ; free virtual = 27988
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1852.105; main = 1521.022; forked = 384.142
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3184.797; main = 2202.680; forked = 982.117
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2234.727 ; gain = 0.000 ; free physical = 18022 ; free virtual = 27987
+INFO: [Common 17-1381] The checkpoint '/upb/users/n/nleerman/profiles/unix/agce/Courses/RC/Lab_1/Lab_1.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 17:35:10 2026...

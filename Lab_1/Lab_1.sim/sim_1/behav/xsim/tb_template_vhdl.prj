@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Lab_1.srcs/sources_1/new/no_reg_design.vhd" \
+"../../../../Lab_1.ip_user_files/bd/design_1/ip/design_1_no_reg_design_0_0/sim/design_1_no_reg_design_0_0.vhd" \
+"../../../../Lab_1.ip_user_files/bd/design_1/sim/design_1.vhd" \
+"../../../../Lab_1.srcs/sim_1/imports/RC/tb_template.vhd" \
+
+# Do not sort compile order
+nosort

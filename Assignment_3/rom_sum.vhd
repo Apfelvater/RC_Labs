@@ -39,7 +39,8 @@ architecture Behavioral of rom_sum is
     signal rom_addr     : std_logic_vector(N_ROM_ADDR-1 downto 0) := (others=>'0');
     
     -- User signals
-
+                        -- if every rom_data_o is max value, sum will be N_ROM_DATA*2^m
+    signal sum          : integer range 0 to N_ROM_DATA * (2**N_DATA_OUT - 1);
 
 begin    
     -- ROM: Do not touch
@@ -55,29 +56,9 @@ begin
     -- Process for computations
     proc_calc : process(clk)
     begin
-        -if rising_edge(clk) then
-            if done = '0' then
-                -- 1. Advance the ROM address for the next cycle (up to N_ROM_DATA - 1)
-                if addr_cnt < N_ROM_DATA - 1 then
-                    addr_cnt <= addr_cnt + 1;
-                    rom_addr <= std_logic_vector(to_unsigned(addr_cnt + 1, N_ROM_ADDR));
-                else
-                    -- Keep address at 0 once all addresses have been requested
-                    addr_cnt <= N_ROM_DATA;
-                    rom_addr <= (others => '0');
-                end if;
+        variable add_counter : integer range 0 to (2**N_DATA_OUT - 1);
+        if rising_edge(clk) then
 
-                -- 2. Accumulate data (skip cycle 0 because rom_data_o is not valid yet)
-                if addr_cnt > 0 then
-                    sum <= sum + unsigned(rom_data_o);
-                end if;
-
-                -- 3. Finish after N_ROM_DATA values have been accumulated
-                if addr_cnt = N_ROM_DATA then
-                    done <= '1';
-                end if;
-            end if;
-        end if;
 
     end process proc_calc;
 
